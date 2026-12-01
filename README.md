@@ -45,6 +45,14 @@ Repository: https://github.com/Yajat-Sharma/exam-prep-agent
 
 ---
 
+DataPilot  
+Data quality, cleaning, and exploratory data analysis platform for CSV and PDF datasets, with reproducible workflows, quality scoring, statistical distortion detection, and plain-English insights.  
+Tech: <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />  
+Repository: https://github.com/Yajat-Sharma/datapilot  
+Live: https://datapilot-huog.vercel.app/
+
+---
+
 Invento  
 Serverless smart inventory and expiry management web app for Horizon Business Solutions. Live: https://invento.horizonbs.in  
 Tech: Serverless, Firebase, PostgreSQL
