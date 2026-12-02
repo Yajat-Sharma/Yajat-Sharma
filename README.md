@@ -27,14 +27,16 @@ Featured Projects
 LocalServices  
 Hyperlocal home-services marketplace for Maharashtra with roles for customers, providers and admins; real-time chat and live tracking.  
 Tech: <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=F5C842" /> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /> <img src="https://img.shields.io/badge/Twilio-FF3D00?style=flat-square&logo=twilio&logoColor=white" />  
-Repository: https://github.com/Yajat-Sharma/localservices
+Repository: https://github.com/Yajat-Sharma/localservices  
+Live: https://localservices-five.vercel.app/
 
 ---
 
 RunRush  
 Offline-first running platform with streak tracking, AI insights, social feed, badges and leaderboards.  
 Tech: <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Vanilla%20JS-F5C842?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Resend-0D1117?style=flat-square" />  
-Repository: https://github.com/Yajat-Sharma/Runrush
+Repository: https://github.com/Yajat-Sharma/Runrush  
+Live: https://www.runrush.me
 
 ---
 
