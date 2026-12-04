@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="learning">
+  <rect width="24" height="24" rx="5" fill="#0d1117"/>
+  <g fill="none" stroke="#F5C842" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 7.5c-2-1.3-4.5-1.6-7-1v10.5c2.5-.6 5-.3 7 1 2-1.3 4.5-1.6 7-1V6.5c-2.5-.6-5-.3-7 1z"/>
+    <line x1="12" y1="7.5" x2="12" y2="18" stroke="#5DCAA5"/>
+  </g>
+</svg>
