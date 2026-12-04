@@ -1,100 +1,78 @@
-<img src="./header.svg" alt="header" />
-
+<div align="right">
+<img src="./header.svg" alt="Yajat Sharma" width="80%" />
+</div>
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=F5C842&width=800&lines=Full-Stack+Engineer+%7C+Data+Scientist;Building+India-scale+products+from+Mumbai;Multi-Agent+AI+%7C+Hyperlocal+Platforms" alt="typing" />
+### Data Science & Full-Stack Engineering · Mumbai, India
 
-<br />
+Computer Engineering student at the University of Mumbai (B.E. 2028).<br/>
+I build data products that run in production, not just in notebooks.
 
-<img src="https://img.shields.io/badge/Mumbai%2C%20India-F5C842?style=flat-square&logo=map-marker" alt="location" /> <img src="https://img.shields.io/badge/Available%20for%20Internships-F5C842?style=flat-square" alt="available" /> <img src="https://img.shields.io/badge/3rd%20Year%2C%20Computer%20Engineering-F5C842?style=flat-square" alt="year" /> <img src="https://img.shields.io/badge/Building%20in%20Public-F5C842?style=flat-square" alt="building" />
+<a href="https://www.linkedin.com/in/yajatsharma14/"><img src="https://img.shields.io/badge/LinkedIn-yajatsharma14-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:yajats@gmail.com"><img src="https://img.shields.io/badge/Email-yajats%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Open%20to-Internships-2ea44f?style=flat-square" alt="Open to internships" />
 
 </div>
 
 ---
 
-About
+## About
 
-I am a Computer Engineering student at Mumbai University who builds production-grade full-stack applications and multi-agent AI systems for India-scale problems (hyperlocal services, ed-tech, business automation). My career focus is Data Science and Data Engineering.
+- 🎯 **Focus:** Data Science and Data Engineering, backed by solid full-stack skills to ship what I build
+- 🔭 **Building:** DataPilot (automated data cleaning & EDA) and RunRush (AI-powered running platform)
+- 📚 **Learning:** SQL at depth, scikit-learn, data pipelines (Airflow / dbt), DSA, system design
+- 🤝 **Looking for:** Internships in Data Science, Data Engineering or Full-Stack development
 
-| Currently building | Currently learning | Looking for |
+---
+
+## Featured Projects
+
+### 📊 [DataPilot](https://github.com/Yajat-Sharma/datapilot) · [Live demo](https://datapilot-huog.vercel.app/)
+Automated data-quality and EDA platform. Upload a CSV, Excel or PDF table and get a 0–100 quality score, one-click fixes with preview and undo, statistical distortion checks (how each fix shifts mean, median and spread) and plain-English insights. Exports the cleaned file plus a reproducible pandas script.
+
+`Python` `FastAPI` `pandas` `SciPy` `Next.js` `TypeScript`
+
+### 🌦️ [Mausam IQ: Panchayat Weather Intelligence](https://github.com/Yajat-Sharma/Panchayat-Weather-Intelligence) · [Live demo](https://panchayat-weather-intelligence.vercel.app)
+ML system that downscales coarse block-level weather forecasts to individual Gram Panchayats for farm advisories (Smart India Hackathon problem statement). Residual-correction XGBoost models for 5 variables, terrain features from a 30 m Copernicus DEM, and p10/p50/p90 quantile models for uncertainty.
+
+`Python` `XGBoost` `Geospatial` `ERA5` `TypeScript`
+
+### 🏃 [RunRush](https://github.com/Yajat-Sharma/Runrush) · [Live demo](https://www.runrush.me)
+Offline-first running PWA built solo, end to end: live GPS tracking, in-ear voice coaching, an AI coach grounded in each runner's history, training-load analytics (ACWR injury-risk zones) and 1v1 / group challenges. 400+ commits and 690+ automated tests.
+
+`Python` `Flask` `PostgreSQL` `JavaScript` `PWA` `pytest`
+
+### 🤖 [AI Exam Prep Agent](https://github.com/Yajat-Sharma/exam-prep-agent) · [Live demo](https://exam-prep-agent.vercel.app)
+Multi-agent pipeline that predicts high-priority Mumbai University exam topics. Four parallel agents (past papers, syllabus, web, student discussions) feed a weighted evidence-fusion score that produces ranked topics, predicted questions and study plans.
+
+`n8n` `Llama 3.3 70B` `Groq` `RAG` `Next.js` `TypeScript`
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+| Project | What it is | Stack |
 |---|---|---|
-| RunRush, Invento, multi-agent exam-prep pipeline | DSA, System Design, Data Engineering, CI/CD | Internships in Data Science, Data Engineering, Full-Stack |
+| [LocalServices](https://localservices-five.vercel.app/) | Hyperlocal home-services marketplace with real-time chat and live tracking | Next.js, PostgreSQL, Prisma, Socket.io |
+| [Invento](https://github.com/Yajat-Sharma/Invento) | Inventory and expiry management for a retail client | JavaScript, Firebase |
+
+</details>
 
 ---
 
-Featured Projects
+## Tech Stack
 
-LocalServices  
-Hyperlocal home-services marketplace for Maharashtra with roles for customers, providers and admins; real-time chat and live tracking.  
-Tech: <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=F5C842" /> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /> <img src="https://img.shields.io/badge/Twilio-FF3D00?style=flat-square&logo=twilio&logoColor=white" />  
-Repository: https://github.com/Yajat-Sharma/localservices  
-Live: https://localservices-five.vercel.app/
-
----
-
-RunRush  
-Offline-first running platform with streak tracking, AI insights, social feed, badges and leaderboards.  
-Tech: <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Vanilla%20JS-F5C842?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Resend-0D1117?style=flat-square" />  
-Repository: https://github.com/Yajat-Sharma/Runrush  
-Live: https://www.runrush.me
-
----
-
-AI Exam Prep Agent  
-Multi-agent n8n pipeline predicting Mumbai University exam topics. Four parallel research agents with evidence fusion and weighted confidence scoring (PYQ 40%, Syllabus 30%, Web 20%, Social 10%).  
-Tech: <img src="https://img.shields.io/badge/Llama%203.3%2070B-0D1117?style=flat-square" /> <img src="https://img.shields.io/badge/n8n-5DCAA5?style=flat-square&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/Groq-0D1117?style=flat-square" /> <img src="https://img.shields.io/badge/RAG-0D1117?style=flat-square" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />  
-Repository: https://github.com/Yajat-Sharma/exam-prep-agent
-
----
-
-DataPilot  
-Data quality, cleaning, and exploratory data analysis platform for CSV and PDF datasets, with reproducible workflows, quality scoring, statistical distortion detection, and plain-English insights.  
-Tech: <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />  
-Repository: https://github.com/Yajat-Sharma/datapilot  
-Live: https://datapilot-huog.vercel.app/
-
----
-
-Invento  
-Serverless smart inventory and expiry management web app for Horizon Business Solutions. Live: https://invento.horizonbs.in  
-Tech: Serverless, Firebase, PostgreSQL
-
----
-
-Technical Skills
-
-| Category | Tools |
+| | |
 |---|---|
-| Languages | Python, JavaScript, C++, HTML/CSS, Bash |
-| Frontend | Next.js, React, Tailwind CSS |
-| Backend | Node.js, Flask, FastAPI, Express, Prisma |
-| Data and Cloud | PostgreSQL, MongoDB, Firebase, Docker |
-| AI and Automation | n8n, Groq API, LLM orchestration, RAG, multi-agent systems |
-| Tools | Git, Postman, Figma, VS Code |
+| **Data & ML** | Python · pandas · NumPy · scikit-learn · XGBoost · SciPy · SQL · Tableau · Power BI |
+| **Backend** | FastAPI · Flask · Node.js · Express · Prisma |
+| **Frontend** | Next.js · React · TypeScript · Tailwind CSS |
+| **Databases & Cloud** | PostgreSQL · MongoDB · Firebase · Docker · Vercel · Render |
+| **AI** | LLM APIs · RAG · multi-agent workflows · n8n |
+| **Languages** | Python · JavaScript / TypeScript · C++ · SQL · Bash |
 
 ---
-
-GitHub Activity
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Yajat-Sharma&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=F5C842&icon_color=5DCAA5&hide_border=true" alt="stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yajat-Sharma&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=F5C842&icon_color=5DCAA5&hide_border=true" alt="top langs" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yajat-Sharma&theme=tokyonight&background=0d1117&hide_border=true" alt="streak" />
-
+<sub>Always happy to talk about data, products, or a good long run 🏃</sub>
 </div>
-
----
-
-## Let's Connect
-
-Open to internships and collaborations in data science, data engineering and full-stack development.
-
-<a href="https://www.linkedin.com/in/yajat-sharma2006/">
-  <img src="https://img.shields.io/badge/LinkedIn-Yajat%20Sharma-0d1117?style=for-the-badge&logo=linkedin&logoColor=F5C842&labelColor=1f2937" alt="LinkedIn profile of Yajat Sharma"/>
-</a><br>
-<a href="mailto:yajats@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-yajats%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=F5C842&labelColor=1f2937" alt="Email Yajat Sharma"/>
-</a>
